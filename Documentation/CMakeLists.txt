@@ -2,6 +2,7 @@ install(FILES
   ibacm.md
   ibsrpdm.md
   libibverbs.md
+  libmlx5.md
   librdmacm.md
   rxe.md
   udev.md
