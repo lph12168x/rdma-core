@@ -13,6 +13,9 @@ target_link_libraries(ibv_asyncwatch LINK_PRIVATE ibverbs)
 rdma_executable(ibv_devices device_list.c)
 target_link_libraries(ibv_devices LINK_PRIVATE ibverbs)
 
+rdma_executable(ibv_simple_test simple_test.c)
+target_link_libraries(ibv_simple_test LINK_PRIVATE ibverbs)
+
 rdma_executable(ibv_devinfo devinfo.c)
 target_link_libraries(ibv_devinfo LINK_PRIVATE ibverbs)
 
